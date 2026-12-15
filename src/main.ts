@@ -14,4 +14,5 @@ await app.init({
 })
 
 document.body.appendChild(app.canvas);
+await app.initGame();
 globalThis.__PIXI_APP__ = app;
