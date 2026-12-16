@@ -1,4 +1,8 @@
 export const GAME_CONFIG = {
     DESIGN_WIDTH: 1536,
     DESIGN_HEIGHT: 830,
+    WIDTH: 1200,
+    HEIGHT: 650,
+    FRAME_OFFSET_Y: 600,
+    FRAME_OFFSET_X: 1200,
 } as const;
